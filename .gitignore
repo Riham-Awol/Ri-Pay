@@ -1,0 +1,13 @@
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Local SQLite databases (regenerated + seeded on start)
+services/**/data/*.sqlite
+services/**/data/*.sqlite-shm
+services/**/data/*.sqlite-wal
+
+# Logs / env
+*.log
+.env
+.DS_Store

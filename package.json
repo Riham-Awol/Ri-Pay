@@ -1,0 +1,32 @@
+{
+  "name": "ri-pay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "InterBank QR — an interoperable QR merchant payment system modeling a central payment switch (EthSwitch-style interoperability).",
+  "scripts": {
+    "start:bank-a": "node services/bank/bank-a.js",
+    "start:bank-b": "node services/bank/bank-b.js",
+    "start:switch": "node services/switch/index.js",
+    "start:merchant": "node services/merchant/index.js",
+    "backend": "concurrently -n bankA,bankB,switch,merchant -c blue,magenta,green,yellow \"npm:start:bank-a\" \"npm:start:bank-b\" \"npm:start:switch\" \"npm:start:merchant\"",
+    "frontend": "npm --prefix frontend run dev",
+    "dev": "concurrently -n backend,frontend -c cyan,white \"npm run backend\" \"npm run frontend\"",
+    "install:all": "npm install && npm --prefix frontend install",
+    "reset": "rm -f services/*/data/*.sqlite services/*/data/*.sqlite-*",
+    "smoke": "node scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "qrcode": "^1.5.4",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
