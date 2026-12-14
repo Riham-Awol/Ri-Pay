@@ -1,5 +1,14 @@
-# RiPay — InterBank QR Payment System
+<div align="center">
 
+# RiPay
+
+**Interoperable QR merchant payment system: a customer from any bank scans a merchant's QR and pays in real time through a central switch.**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+</div>
+
+---
 > An **interoperable QR merchant payment system**: a customer from *any* bank
 > scans a merchant's QR and pays in real time, with a central **switch** routing
 > the transaction between the customer's bank and the merchant's bank — modeling
