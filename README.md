@@ -234,3 +234,11 @@ Node + Express · better‑sqlite3 (row‑locking transactions) · `qrcode` · `
 > types the amount, printed once). A **dynamic** QR encodes merchant ID + amount
 > + unique reference + expiry + signature, generated per sale — more secure, and
 > the one built here.
+
+---
+
+## 👩‍💻 Author
+
+**Riham Awol**: Full-Stack Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-Riham--Awol-181717?style=flat-square&logo=github)](https://github.com/Riham-Awol) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E11D48?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-psi-five-pybfliaesh.vercel.app)
